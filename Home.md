@@ -1,4 +1,8 @@
-Welcome to the VitaGrafix wiki!
+<p align="center">
+<img src="http://psvita.chvila.sk/docs/logo_169p.png">
+<br>
+Welcome to the <strong>VitaGrafix</strong> wiki!
+</p>
 
 ## What is VitaGrafix?
 VitaGrafix is a taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games (to get better visuals, higher FPS or longer battery life).
