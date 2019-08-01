@@ -46,7 +46,7 @@ The format is `OPTION=VALUE`, each on a separate line.
 | option         | description                                     | valid values  | default |
 |:--------------:| ----------------------------------------------- | ------------- | ------- |
 | ENABLED        | Enables/disables the plugin.<br>Setting this to **OFF** disables all game modifications. | **ON:** `1`, `on` or `true`<br>**OFF:** `0`, `off` or `false` | **ON** |
-| OSD            | Enables/disables the small overlay that is shown during first few seconds when starting a game. | **ON:** `1`, `on` or `true`<br>**OFF:** `0`, `off` or `false` | **ON** |
+| OSD            | Enables/disables the small overlay that is<br>shown during first few seconds when starting a game. | **ON:** `1`, `on` or `true`<br>**OFF:** `0`, `off` or `false` | **ON** |
 | LOG            | Enables/disables logging<br>(to *ux0:data/VitaGrafix/log.txt* file) | **ON:** `1`, `on` or `true`<br>**OFF:** `0`, `off` or `false` | **ON** |
 | FB             | Framebuffer resolution | **ON:**<br>`960x544`<br>`720x408`<br>`640x368`<br><br>**OFF:**<br>`0`, `off` or `false` | **OFF** |
 | IB             | Internal buf. resolution | **ON:**<br>`WxH` where:<br>*1 <= **W** <= 960*<br>*1 <= **H** <= 544*<br><br>If patch supports multiple res.<br>(e.g. dyn. res. scaling) use:<br>`WxH,WxH,...`<br><br>**OFF:**<br>`0`, `off` or `false` | **OFF** |
