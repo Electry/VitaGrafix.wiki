@@ -2,6 +2,9 @@
 <img src="http://psvita.chvila.sk/docs/logo_169p.png">
 <br>
 Welcome to the <strong>VitaGrafix</strong> wiki!
+<br>
+<br>
+<strong>! WIP: This wiki is being updated for upcoming v5.0 release. !</strong>
 </p>
 
 ## What is VitaGrafix?
