@@ -55,7 +55,7 @@ The format is `OPTION=VALUE`, each on a separate line.
 
 **TIP:** If you leave some options out, the plugin will use their default values.
 <br>
-**TIP:** If patch supports multiple **IB** res. and you don't specify them all, the last `WxH` will be used for those that would go after. It is therefore perfectly fine to just use `IB=960x544` to *disable* dynamic res. scaling in such situations. 
+**TIP:** If patch supports multiple **IB** res. and you don't specify them all, the last `WxH` will be used for those that would go after. It is therefore perfectly fine to just use `IB=960x544` to set them all to 960x544 (e.g. to disable dynamic res. scaling) in such situations. 
 
 ## Comments
 Comments always start with *#* character. They can, but don't need to be on a separate line.
