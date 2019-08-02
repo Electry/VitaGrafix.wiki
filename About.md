@@ -17,3 +17,5 @@ It patches eboot.bin executable on game start-up, allowing us to alter game’s 
 
 <br>
 <br>
+
+# Legal
