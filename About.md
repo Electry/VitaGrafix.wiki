@@ -19,3 +19,8 @@ It patches eboot.bin executable on game start-up, allowing us to alter game’s 
 <br>
 
 # Legal
+
+VitaGrafix is licensed under [GNU GPL v3](https://github.com/Electry/VitaGrafix/blob/master/LICENSE.md)
+
+<br>
+<br>
