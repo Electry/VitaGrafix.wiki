@@ -1,5 +1,4 @@
 <p align="center">
-<img src="http://psvita.chvila.sk/docs/logo_169p.png">
 <br>
 Welcome to the <strong>VitaGrafix</strong> wiki!
 <br>
