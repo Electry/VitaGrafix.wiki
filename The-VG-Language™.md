@@ -153,8 +153,8 @@ Operator precedence is honored, order is similar to C-like languages. Brackets (
 | \|       | primitive            | bitwise OR                  | `14 \| 5` equals `15`            |
 | ^        | primitive            | bitwise XOR                 | `14 ^ 5` equals `11`             |
 | &        | primitive            | bitwise AND                 | `14 & 5` equals `4`              |
-| <<       | primitive            | bitwise left shift          | `14 >> 2` equals `3`             |
-| >>       | primitive            | bitwise right shift         | `14 << 2` equals `56`            |
+| <<       | primitive            | bitwise left shift          | `14 << 2` equals `56`            |
+| >>       | primitive            | bitwise right shift         | `14 >> 2` equals `3`             |
 | .        | raw                  | concatenation               | `DEr . ADr` equals `DE AD r`     |
 | *        | primitive **\*** raw | raw repeat                  | `nop * 2` equals `00 BF 00 BF r` |
 
